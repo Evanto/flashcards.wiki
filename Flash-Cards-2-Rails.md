@@ -10,7 +10,9 @@ foo = _
 ```
 Creating an associated object: create a new @comment object that belongs to an existing @post object.
 @comment = ...(params.require(:comment).permit(:body))
+```
 @comment = @post.comments.create(params.require(:comment).permit(:body))
+```
 
 Empty on Nil gives NoMethodError: Running ... on something that is nil will throw a NoMethodError. That is where .blank? comes in.
 
