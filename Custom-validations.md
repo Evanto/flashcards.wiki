@@ -1,5 +1,7 @@
 # Rails ActiveRecord Custom Validations  
-[Rusrails: Валидации ActiverRecord](http://rusrails.ru/active-record-validations)
+* [Rusrails: Валидации ActiverRecord](http://rusrails.ru/active-record-validations)  
+* [Hackernoon: Performing custom validations in Rails ](https://hackernoon.com/performing-custom-validations-in-rails-an-example-9a373e807144)  
+* [Medium: A quick guide to model errors in Rails](https://medium.com/@rfleury2/a-quick-guide-to-model-errors-in-rails-965e2be3ac93)   
 
 * We write validations in the Model, it's the right place to add them in Rails.
 * Typically you make custom validation a private method (not accessible outside of the current class (model)).
@@ -52,3 +54,5 @@ c.valid? # returns false or true
 c.errors.full_messages # see all error messages
 c.errors # look at the errors themselves
 ```
+## How to show only one validation error message per attribute
+* [Rails: how to show only one validation error message per attribute](https://medium.com/@stebo/rails-how-to-show-only-one-validation-error-message-per-attribute-37b931a60447)
