@@ -26,5 +26,16 @@ for instance, here is my custom validation from flashcards:
     end
   end
 ```
+We can also make validations that are not attached to any attribute at all. Example:
+```
+validate :no_users_on_monday, :on  => :create
 
+private
+
+def validate :no_users_on_monday
+  if Time.now.wday == 1
+    errors.add(:base, “No users on mondays!”)
+  end
+end
+```
 
