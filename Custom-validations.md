@@ -10,6 +10,18 @@ def my_validation
   end
 end
 ```
+for instance, here is my custom validation from flashcards:
+```
+  validate :fields_equal?
 
+  private
+
+  def fields_equal?
+    if self.original_text.to_s.downcase == self.translated_text.to_s.downcase
+      errors.add(:original_text, "Не может совпадать с ответом")
+      errors.add(:translated_text, "Не может совпадать с вопросом")
+    end
+  end
+```
 
 
