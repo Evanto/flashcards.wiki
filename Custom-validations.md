@@ -38,4 +38,10 @@ def validate :no_users_on_monday
   end
 end
 ```
-
+Checking validations and errors on the Rails console:
+```
+c = Card.new(:field_1 => “someword”, field_2 => “someword” )
+c.valid? # returns false or true
+c.errors.full_messages # see all error messages
+```
+c.errors # look at the errors themselves
