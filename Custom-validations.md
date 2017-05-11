@@ -32,7 +32,8 @@ for instance, here is my custom validation from flashcards:
     end
   end
 ```
-We can also make validations that are not attached to any attribute at all. Example:
+We can also make validations that are not attached to any attribute at all. In this case, instead of adding errors to specific attribute, we add them to :base. This error is not attached to any attribute, it’s just a general error on an object. Example:
+
 ```
 validate :no_users_on_monday, :on  => :create
 
