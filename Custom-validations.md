@@ -1,6 +1,11 @@
-We write validations in the Model, it's the right place to add them in Rails.
-Typically you make custom validation a private method (not accessible outside of the current class (model)).
-Errors are present in the errors array
+Rails ActiveRecord Custom Validations
+
+* We write validations in the Model, it's the right place to add them in Rails.
+* Typically you make custom validation a private method (not accessible outside of the current class (model)).
+* Errors, if there are any, "live" in the errors array  
+* If an error message got added to the errors array (are present there), a validation fails. That’s all that .valid? (in rails console) actually does: it runs the validations, lets them add in the errors to the errors array, and at the end it returns true or false based on weather the array is empty (true if the array is empty, false otherwise). So in your custom validation, all you have to do is add an error to make the object invalid and therefore fail validations.
+* test_case is any condition you are testing out to see if it’s true or not. If it’s true, then validation fails. In this case it will call errors.add  
+
 Custom validation formula:
 ```
 validate :my_validation
