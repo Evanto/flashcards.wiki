@@ -34,13 +34,13 @@ private
 
 def validate :no_users_on_monday
   if Time.now.wday == 1
-    errors.add(:base, “No users on mondays!”)
+    errors.add(:base, "No users on mondays!")
   end
 end
 ```
 Checking validations and errors on the Rails console:
 ```
-c = Card.new(:field_1 => “someword”, field_2 => “someword” )
+c = Card.new(:field_1 => "someword", field_2 => "someword")
 c.valid? # returns false or true
 c.errors.full_messages # see all error messages
 c.errors # look at the errors themselves
