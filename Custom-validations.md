@@ -1,4 +1,5 @@
 Rails ActiveRecord Custom Validations
+[Rusrails: Валидации ActiverRecord](http://rusrails.ru/active-record-validations)
 
 * We write validations in the Model, it's the right place to add them in Rails.
 * Typically you make custom validation a private method (not accessible outside of the current class (model)).
