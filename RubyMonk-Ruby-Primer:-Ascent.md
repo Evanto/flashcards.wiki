@@ -15,3 +15,4 @@ puts a + b
 addition = lambda {|a, b| return a + b }
 puts addition.call(5, 6)
 ```
+`lambda` is the most commonly used word to create a block in Ruby. Looks like a method, but there's no class or object. A block is like a method, but one that isn’t associated with any object. Are blocks objects? Yes, like almost everything else in Ruby, they are.
