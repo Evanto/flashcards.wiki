@@ -7,3 +7,4 @@ Range to array:
  "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
 
 ```
+[The Bastards Book of Ruby: Collections](http://ruby.bastardsbook.com/chapters/collections/)
