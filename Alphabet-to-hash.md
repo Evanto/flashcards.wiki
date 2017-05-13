@@ -7,6 +7,18 @@ Range to array:
  "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
 
 ```
+```
+arr = [[1, "a"], [2, "b"], [3, "c"]]     
+
+hash = {}
+arr.each do |x|
+   key = x[0]
+   val = x[1]
+   hash[key] = val
+end 
+ puts hash
+# => {1=>"a", 2=>"b", 3=>"c"}
+```
 [The Bastards Book of Ruby: Collections](http://ruby.bastardsbook.com/chapters/collections/)
 [Using range as a key in a hash](https://www.ruby-forum.com/topic/148494)
 ```
